@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block title %}Бренды - AutoElite{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Наши бренды</h1>
+    
+    <div class="row">
+        {% for brand in brands_with_counts %}
+        <div class="col-md-4 mb-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <h4 class="card-title">{{ brand.name }}</h4>
+                    <p class="text-muted">{{ brand.country }}</p>
+                    <p class="card-text">{{ brand.description|truncatewords:30 }}</p>
+                    <p class="text-muted">Основан в {{ brand.founded_year }} году</p>
+                    <p class="text-primary">
+                        <strong>{{ brand.models_count }} моделей</strong>
+                    </p>
+                    <a href="{% url 'car_list' %}?brand={{ brand.id }}" class="btn btn-primary">
+                        Смотреть автомобили
+                    </a>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12">
+            <div class="alert alert-info text-center">
+                Бренды не найдены
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

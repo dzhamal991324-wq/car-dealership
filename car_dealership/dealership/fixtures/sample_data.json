@@ -1,0 +1,131 @@
+[
+{
+    "model": "dealership.brand",
+    "pk": 1,
+    "fields": {
+        "name": "Toyota",
+        "country": "Japan",
+        "founded_year": 1937,
+        "description": "Один из крупнейших автопроизводителей в мире"
+    }
+},
+{
+    "model": "dealership.brand",
+    "pk": 2,
+    "fields": {
+        "name": "BMW",
+        "country": "Germany",
+        "founded_year": 1916,
+        "description": "Немецкий производитель автомобилей и мотоциклов"
+    }
+},
+{
+    "model": "dealership.brand",
+    "pk": 3,
+    "fields": {
+        "name": "Tesla",
+        "country": "USA",
+        "founded_year": 2003,
+        "description": "Производитель электромобилей и решений для чистой энергии"
+    }
+},
+{
+    "model": "dealership.carmodel",
+    "pk": 1,
+    "fields": {
+        "brand": 1,
+        "name": "Camry",
+        "body_type": "SEDAN",
+        "fuel_type": "HYBRID",
+        "transmission": "AUTOMATIC",
+        "engine_size": "2.5",
+        "horsepower": 208,
+        "production_year": 2023,
+        "seats": 5
+    }
+},
+{
+    "model": "dealership.carmodel",
+    "pk": 2,
+    "fields": {
+        "brand": 2,
+        "name": "X5",
+        "body_type": "SUV",
+        "fuel_type": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "engine_size": "3.0",
+        "horsepower": 335,
+        "production_year": 2023,
+        "seats": 5
+    }
+},
+{
+    "model": "dealership.carmodel",
+    "pk": 3,
+    "fields": {
+        "brand": 3,
+        "name": "Model 3",
+        "body_type": "SEDAN",
+        "fuel_type": "ELECTRIC",
+        "transmission": "AUTOMATIC",
+        "engine_size": "0.0",
+        "horsepower": 283,
+        "production_year": 2023,
+        "seats": 5
+    }
+},
+{
+    "model": "dealership.car",
+    "pk": 1,
+    "fields": {
+        "model": 1,
+        "vin": "JTDBU4EE3LJ123456",
+        "color": "Белый",
+        "mileage": 0,
+        "price": "2500000.00",
+        "condition": "NEW",
+        "year": 2023,
+        "description": "Новый Toyota Camry Hybrid в комплектации Prestige",
+        "features": "Кожаный салон, панорамная крыша, адаптивный круиз-контроль",
+        "is_available": true,
+        "created_at": "2024-01-15T10:00:00Z",
+        "updated_at": "2024-01-15T10:00:00Z"
+    }
+},
+{
+    "model": "dealership.car",
+    "pk": 2,
+    "fields": {
+        "model": 2,
+        "vin": "WBAJF0C58LGW78901",
+        "color": "Черный",
+        "mileage": 1500,
+        "price": "5500000.00",
+        "condition": "DEMO",
+        "year": 2023,
+        "description": "Демо-версия BMW X5 xDrive40i",
+        "features": "Пакет M Sport, кожа Merino, система驾驶 Assistance Professional",
+        "is_available": true,
+        "created_at": "2024-01-14T14:30:00Z",
+        "updated_at": "2024-01-14T14:30:00Z"
+    }
+},
+{
+    "model": "dealership.car",
+    "pk": 3,
+    "fields": {
+        "model": 3,
+        "vin": "5YJ3E1EA2PF567890",
+        "color": "Красный",
+        "mileage": 0,
+        "price": "4200000.00",
+        "condition": "NEW",
+        "year": 2023,
+        "description": "Новый Tesla Model 3 Long Range",
+        "features": "Премиум салон, автопилот, стеклянная крыша",
+        "is_available": true,
+        "created_at": "2024-01-13T09:15:00Z",
+        "updated_at": "2024-01-13T09:15:00Z"
+    }
+}
+]
